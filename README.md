@@ -18,3 +18,8 @@ I've experimeted toward these goals variously. My current solution seems to be:
   - hugo CMS can parse the data into web content
 
 Along the way, I experimented with Jekyll, Zotero, and even Notion.
+
+## Project Files
+
+- [TODO.md](TODO.md) : current and open tasks
+- [CHANGELOG.md](CHANGELOG.md) : major developments
