@@ -1,6 +1,9 @@
-
-
-
+> **Archived experiment (2026-12-23).** This repository was a sandbox
+> for bibliography format experiments (BibTeX, Hayagriva, Pandoc, Hugo)
+> with sample data only. The canonical bibliography of Dylan Kinnett's
+> published and performed works lives in the writing repository, at
+> `assets/data/biblio/bibliography.bib`, with its guide in
+> `assets/data/biblio/AGENTS.md`. Nothing here needs merging into it.
 
 biblio
 ================================================================================
